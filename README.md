@@ -7,3 +7,17 @@ I'm a student at **Kalinga Institute of Industrial Technology (KIIT)**, beginnin
 - C Programming (Basics)
 - Java (Basics)
 - Git & GitHub
+
+### 🌱 Exploring Next
+- HTML & CSS
+- JavaScript
+- Web Development
+
+### 🚀 Projects
+- **Simple Calculator** – A beginner project to practice programming fundamentals.
+
+### 🎯 My Goals
+- Build strong programming fundamentals.
+- Become a Full-Stack Developer.
+- Create meaningful projects.
+- Contribute to Open Source.
